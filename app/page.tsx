@@ -3,6 +3,8 @@ import { HeroContour } from "@/lib/contour";
 import Tile from "@/components/Tile";
 import EstatesShowcase from "@/components/EstatesShowcase";
 import Portrait from "@/components/Portrait";
+import VideoReel from "@/components/VideoReel";
+import { videos } from "@/lib/videos";
 import { tiles } from "@/lib/expertise";
 import { principles } from "@/lib/realestate";
 import { insights } from "@/lib/insights";
@@ -71,6 +73,15 @@ export default function Home() {
             <li key={t}><h3>{t}</h3><p>{d}</p></li>
           ))}
         </ul>
+      </div>
+
+      <div className="alt">
+        <div className="wrap sect" aria-labelledby="watch-h">
+          <p className="eyebrow">Watch</p>
+          <h2 id="watch-h" className="h2" style={{ marginTop: 14 }}>In his own words.</h2>
+          <p className="lead" style={{ marginTop: 22 }}>Short talks from Banji Alabi, Esq. Best with the sound on.</p>
+          <VideoReel videos={videos} />
+        </div>
       </div>
 
       <div className="rule">
